@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Sample print kit — Service for the unseen</title>
+  <style>
+    @page { size: letter; margin: 0; }
+    :root {
+      --paper: #F7F3EE;
+      --ink: #2C2A28;
+    }
+    html, body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      font-family: system-ui, sans-serif;
+    }
+    .page {
+      width: 8.5in;
+      height: 11in;
+      padding: 0.78in 0.75in 1.15in;
+      page-break-after: always;
+      overflow: hidden;
+      box-sizing: border-box;
+      position: relative;
+    }
+    h1 { font-size: 22pt; margin: 0 0 12pt; }
+    p, li { font-size: 12pt; line-height: 1.45; }
+    .running {
+      position: absolute;
+      bottom: 0.4in;
+      left: 0.75in;
+      right: 0.75in;
+      font-size: 8pt;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .wave { opacity: 0.4; }
+  </style>
+</head>
+<body>
+  <section class="page">
+    <h1>One board. One page.</h1>
+    <p>Print kits need physical geometry, real text, and no interactive ARIA.</p>
+    <ul>
+      <li>Body copy stays at or above 12pt.</li>
+      <li>Decorative chrome may be smaller and should be flagged.</li>
+    </ul>
+    <svg class="wave" width="120" height="24" aria-hidden="true" focusable="false">
+      <path d="M0 12 Q30 0 60 12 T120 12" fill="none" stroke="#4A5D4E" stroke-width="2"/>
+    </svg>
+    <div class="running">Service for the unseen · sample kit</div>
+  </section>
+</body>
+</html>

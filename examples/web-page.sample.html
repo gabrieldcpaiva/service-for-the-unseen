@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Sample web page — Service for the unseen</title>
+  <style>
+    :root {
+      --paper: #F7F3EE;
+      --ink: #2C2A28;
+      --moss: #4A5D4E;
+    }
+    body {
+      margin: 0;
+      font: 18px/1.5 system-ui, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      max-width: 65ch;
+      margin-inline: auto;
+      padding: 2rem 1rem 4rem;
+    }
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--moss);
+      outline-offset: 3px;
+    }
+    .status[aria-live] { min-height: 1.5em; }
+  </style>
+</head>
+<body>
+  <header>
+    <p>Demo kit</p>
+  </header>
+  <main>
+    <h1>Readable by default</h1>
+    <p>This sample shows landmarks, a single h1, and focus styles.</p>
+    <button type="button">Primary action</button>
+    <p class="status" aria-live="polite" id="status"></p>
+  </main>
+  <footer>
+    <p>Service for the unseen</p>
+  </footer>
+</body>
+</html>
